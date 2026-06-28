@@ -3,9 +3,10 @@ import { BookService } from '../../../Service/book.service';
 import { Router } from '@angular/router';
 
 @Component({
-  selector: 'app-book-table',
-  templateUrl: './book-table.component.html',
-  styleUrls: ['./book-table.component.css']
+    selector: 'app-book-table',
+    templateUrl: './book-table.component.html',
+    styleUrls: ['./book-table.component.css'],
+    standalone: false
 })
 export class BookTableComponent implements OnInit {
   Books: any[] = [];

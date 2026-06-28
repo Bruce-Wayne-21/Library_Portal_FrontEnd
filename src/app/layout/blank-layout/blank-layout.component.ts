@@ -4,11 +4,12 @@ import { jwtDecode } from 'jwt-decode';
 import { BookService, Ibook } from '../../Service/book.service';
 
 @Component({
-  selector: 'app-blank-layout',
-  templateUrl: './blank-layout.component.html',
-  styleUrls: [
-    './blank-layout.component.css',
-  ]
+    selector: 'app-blank-layout',
+    templateUrl: './blank-layout.component.html',
+    styleUrls: [
+        './blank-layout.component.css',
+    ],
+    standalone: false
 })
 export class BlankLayoutComponent {
 [x: string]: any;

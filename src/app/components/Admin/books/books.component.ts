@@ -4,9 +4,10 @@ import { BookService } from '../../../Service/book.service';
 import { SubcriptionService } from '../../../Service/subcription.service';
 
 @Component({
-  selector: 'app-books',
-  templateUrl: './books.component.html',
-  styleUrl: './books.component.css'
+    selector: 'app-books',
+    templateUrl: './books.component.html',
+    styleUrl: './books.component.css',
+    standalone: false
 })
 export class BooksComponent {
  memberCount: number | null = null;

@@ -3,9 +3,10 @@ import { BookService } from '../../../Service/book.service';
 import { ActivatedRoute, Router } from '@angular/router';
 
 @Component({
-  selector: 'app-author-books',
-  templateUrl: './author-books.component.html',
-  styleUrl: './author-books.component.css'
+    selector: 'app-author-books',
+    templateUrl: './author-books.component.html',
+    styleUrl: './author-books.component.css',
+    standalone: false
 })
 export class AuthorBooksComponent  implements OnInit{
 

@@ -7,9 +7,10 @@ import { BookService } from '../../../Service/book.service';
 import { ToastrService } from 'ngx-toastr';
 
 @Component({
-  selector: 'app-return',
-  templateUrl: './return.component.html',
-  styleUrl: './return.component.css'
+    selector: 'app-return',
+    templateUrl: './return.component.html',
+    styleUrl: './return.component.css',
+    standalone: false
 })
 export class ReturnComponent implements OnInit{
 

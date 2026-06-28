@@ -3,9 +3,10 @@ import { RequestService } from '../../../Service/request.service';
 import { state } from '../../../Service/book-lend.service';
 
 @Component({
-  selector: 'app-records',
-  templateUrl: './records.component.html',
-  styleUrl: './records.component.css'
+    selector: 'app-records',
+    templateUrl: './records.component.html',
+    styleUrl: './records.component.css',
+    standalone: false
 })
 export class RecordsComponent implements OnInit{
 

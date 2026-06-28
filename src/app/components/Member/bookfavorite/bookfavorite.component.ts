@@ -6,9 +6,10 @@ import { Router } from '@angular/router';
 
 
 @Component({
-  selector: 'app-bookfavorite',
-  templateUrl: './bookfavorite.component.html',
-  styleUrl: './bookfavorite.component.css'
+    selector: 'app-bookfavorite',
+    templateUrl: './bookfavorite.component.html',
+    styleUrl: './bookfavorite.component.css',
+    standalone: false
 })
 export class BookfavoriteComponent implements OnInit{
 

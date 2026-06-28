@@ -10,9 +10,10 @@ import { BookService } from '../../../Service/book.service';
 import { ToastrService } from 'ngx-toastr';
 
 @Component({
-  selector: 'app-reserved-books',
-  templateUrl: './reserved-books.component.html',
-  styleUrl: './reserved-books.component.css'
+    selector: 'app-reserved-books',
+    templateUrl: './reserved-books.component.html',
+    styleUrl: './reserved-books.component.css',
+    standalone: false
 })
 export class ReservedBooksComponent implements OnInit {
 

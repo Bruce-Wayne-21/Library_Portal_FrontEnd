@@ -9,9 +9,10 @@ import { UserService } from '../../../Service/user.service';
 import { ToastrService } from 'ngx-toastr';
 
 @Component({
-  selector: 'app-unitt-book',
-  templateUrl: './unitt-book.component.html',
-  styleUrls: ['./unitt-book.component.css']
+    selector: 'app-unitt-book',
+    templateUrl: './unitt-book.component.html',
+    styleUrls: ['./unitt-book.component.css'],
+    standalone: false
 })
 export class UnittBookComponent implements OnInit, OnDestroy {
 

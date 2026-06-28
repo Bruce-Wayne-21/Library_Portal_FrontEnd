@@ -5,9 +5,10 @@ import { RequestService } from '../../../Service/request.service';
 
 
 @Component({
-  selector: 'app-borrowed-history',
-  templateUrl: './borrowed-history.component.html',
-  styleUrl: './borrowed-history.component.css'
+    selector: 'app-borrowed-history',
+    templateUrl: './borrowed-history.component.html',
+    styleUrl: './borrowed-history.component.css',
+    standalone: false
 })
 export class BorrowedHistoryComponent implements OnInit {
 

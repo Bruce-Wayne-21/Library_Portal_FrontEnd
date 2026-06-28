@@ -4,9 +4,10 @@ import { BookService } from '../../Service/book.service';
 import { SubcriptionService } from '../../Service/subcription.service';
 
 @Component({
-  selector: 'app-admin-layout',
-  templateUrl: './admin-layout.component.html',
-  styleUrl: './admin-layout.component.css'
+    selector: 'app-admin-layout',
+    templateUrl: './admin-layout.component.html',
+    styleUrl: './admin-layout.component.css',
+    standalone: false
 })
 export class AdminLayoutComponent implements OnInit  {
   isCollapsed = false;

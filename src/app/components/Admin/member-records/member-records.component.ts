@@ -3,9 +3,10 @@ import { MembersideService } from '../../../Service/memberside.service';
 import { ToastrService } from 'ngx-toastr';
 
 @Component({
-  selector: 'app-member-records',
-  templateUrl: './member-records.component.html',
-  styleUrls: ['./member-records.component.css']
+    selector: 'app-member-records',
+    templateUrl: './member-records.component.html',
+    styleUrls: ['./member-records.component.css'],
+    standalone: false
 })
 export class MemberRecordsComponent implements OnInit {
   memberSearchText: string = ''; 
