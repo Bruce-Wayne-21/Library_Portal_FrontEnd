@@ -6,9 +6,10 @@ import { Router } from '@angular/router';
 import { ToastrService } from 'ngx-toastr';
 
 @Component({
-  selector: 'app-user-profil',
-  templateUrl: './user-profil.component.html',
-  styleUrl: './user-profil.component.css'
+    selector: 'app-user-profil',
+    templateUrl: './user-profil.component.html',
+    styleUrl: './user-profil.component.css',
+    standalone: false
 })
 export class UserProfilComponent  implements OnInit {
   userData: any;

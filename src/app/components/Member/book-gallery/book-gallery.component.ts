@@ -11,9 +11,10 @@ import { ToastrService } from 'ngx-toastr';
 
 
 @Component({
-  selector: 'app-book-gallery',
-  templateUrl: './book-gallery.component.html',
-  styleUrl: './book-gallery.component.css'
+    selector: 'app-book-gallery',
+    templateUrl: './book-gallery.component.html',
+    styleUrl: './book-gallery.component.css',
+    standalone: false
 })
 export class BookGalleryComponent implements OnInit {
 

@@ -5,9 +5,10 @@ import { SubcriptionService } from '../../../Service/subcription.service';
 import Chart from 'chart.js/auto';
 
 @Component({
-  selector: 'app-admin-dash-board',
-  templateUrl: './admin-dash-board.component.html',
-  styleUrls: ['./admin-dash-board.component.css']
+    selector: 'app-admin-dash-board',
+    templateUrl: './admin-dash-board.component.html',
+    styleUrls: ['./admin-dash-board.component.css'],
+    standalone: false
 })
 export class AdminDashBoardComponent implements OnInit {
   memberCount: number | null = null;

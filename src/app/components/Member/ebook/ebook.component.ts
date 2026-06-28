@@ -6,9 +6,10 @@ import { Subcription, SubcriptionService } from '../../../Service/subcription.se
 import { ToastrService } from 'ngx-toastr';
 
 @Component({
-  selector: 'app-ebook',
-  templateUrl: './ebook.component.html',
-  styleUrls: ['./ebook.component.css']
+    selector: 'app-ebook',
+    templateUrl: './ebook.component.html',
+    styleUrls: ['./ebook.component.css'],
+    standalone: false
 })
 export class EbookComponent implements OnInit {
   Ebook: any[] = [];

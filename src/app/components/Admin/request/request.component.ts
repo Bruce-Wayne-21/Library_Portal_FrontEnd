@@ -7,9 +7,10 @@ import { BookService } from '../../../Service/book.service';
 import { ToastrService } from 'ngx-toastr';
 
 @Component({
-  selector: 'app-request',
-  templateUrl: './request.component.html',
-  styleUrls: ['./request.component.css'],
+    selector: 'app-request',
+    templateUrl: './request.component.html',
+    styleUrls: ['./request.component.css'],
+    standalone: false
 })
 export class RequestComponent implements OnInit {
   request: any[] = [];
